@@ -102,13 +102,13 @@ per-shard hashes for the current build are also in the table below and in
 ## Dataset statistics
 
 <!-- STATS:START -->
-**Total rows:** 414,258  ·  **Shards:** 3  ·  generated 2026-11-29T15:58:08+00:00
+**Total rows:** 415,883  ·  **Shards:** 3  ·  generated 2026-11-30T19:54:28+00:00
 
 | shard | rows | size | years | sha256 |
 | --- | ---: | ---: | :---: | --- |
-| [`cve_2022_and_before.csv`](https://github.com/flying-coyote/nvd-csv/releases/download/latest/cve_2022_and_before.csv) | 203,764 | 80.30 MB | 1999–2022 | `088589eba104f9f37f8c73fa48d4c80734c7098e586afb31e11a439a27e25426` |
-| [`cve_2023_to_2025.csv`](https://github.com/flying-coyote/nvd-csv/releases/download/latest/cve_2023_to_2025.csv) | 112,941 | 71.94 MB | 2023–2025 | `2e82d5e4568adb598a8666c8a3a323b1748c60353425465d99e84ad1fc821af7` |
-| [`cve_2026_to_now.csv`](https://github.com/flying-coyote/nvd-csv/releases/download/latest/cve_2026_to_now.csv) | 97,553 | 75.48 MB | 2026 | `35db3f5b1113881246a5f5ae7cef3d7526554d9832481675b89f160bc0372e62` |
+| [`cve_2022_and_before.csv`](https://github.com/flying-coyote/nvd-csv/releases/download/latest/cve_2022_and_before.csv) | 203,766 | 80.30 MB | 1999–2022 | `315ee2a71a899da18437fce020f0a6ad2df2b47f8616d90fb74e48e5c5655ac6` |
+| [`cve_2023_to_2025.csv`](https://github.com/flying-coyote/nvd-csv/releases/download/latest/cve_2023_to_2025.csv) | 112,948 | 71.94 MB | 2023–2025 | `499ccbda3074af8122b6569dbd05c82a94f4ee30230b7a45cb264bec506576cb` |
+| [`cve_2026_to_now.csv`](https://github.com/flying-coyote/nvd-csv/releases/download/latest/cve_2026_to_now.csv) | 99,169 | 77.27 MB | 2026 | `9aca5d2c6cf50a62dbb95dcd81b6f3a733fa51076e8a90fc789c5a4025de359e` |
 
 Full hashes: [`SHA256SUMS`](https://github.com/flying-coyote/nvd-csv/releases/download/latest/SHA256SUMS) (also `data/state.json` → `shards.<name>.sha256`).
 <!-- STATS:END -->
