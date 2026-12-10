@@ -1,7 +1,7 @@
 {
-  "kev_catalog_date": "2026-12-09T20:16:27.4496Z",
-  "last_processed_fetchTime": "2026-12-09T21:52:31.367Z",
-  "last_run_utc": "2026-12-09T21:58:22+00:00",
+  "kev_catalog_date": "2026-12-10T20:48:33.5411Z",
+  "last_processed_fetchTime": "2026-12-10T23:30:05.301Z",
+  "last_run_utc": "2026-12-10T23:42:50+00:00",
   "run_mode_last": "delta",
   "schema_version": 1,
   "shards": {
@@ -13,20 +13,20 @@
       "year_min": 1999
     },
     "cve_2023_to_2025": {
-      "bytes": 75460723,
-      "rows": 112975,
-      "sha256": "fae05340f489ccb0b8a0960c62a97cac395f5c5a9f8249b1daa91373e0c61fe7",
+      "bytes": 75462852,
+      "rows": 112976,
+      "sha256": "e809ac529f69085d201ef7289c76413aaf77beefecff9d4a655c71bc73a45269",
       "year_max": 2025,
       "year_min": 2023
     },
     "cve_2026_to_now": {
-      "bytes": 88575820,
-      "rows": 107806,
-      "sha256": "35e2f4bfe2a2052307b16a46b3f2c2a090b5bf27d12759283b1b54eace73f01a",
+      "bytes": 89376632,
+      "rows": 108738,
+      "sha256": "90adde7c7a5557bdbde5f0da8089744735a4fb3bdb23019b27b601338a9a29f0",
       "year_max": 2026,
       "year_min": 2026
     }
   },
   "split_years": [],
-  "total_rows": 424546
+  "total_rows": 425479
 }
