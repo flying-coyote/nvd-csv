@@ -202,3 +202,4 @@ One line per run: date · mode · added / updated / removed · total.
 - 2026-12-27 · **delta** · +264 / ~35 / -0 · 434,849 total rows
 - 2026-12-28 · **delta** · +523 / ~6855 / -0 · 435,372 total rows
 - 2026-12-29 · **delta** · +615 / ~7598 / -0 · 435,987 total rows
+- 2026-12-30 · **delta** · +714 / ~7788 / -0 · 436,701 total rows
